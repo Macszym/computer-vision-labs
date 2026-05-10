@@ -1,0 +1,29 @@
+# Model weights (often huge)
+*.mdl
+*.pt
+*.pth
+*.h5
+*.keras
+
+# Output videos
+output_video.mp4
+
+# Caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+
+# IDE / env
+.idea/
+.vscode/
+.venv/
+venv/
+
+# Course materials (lecturer-provided, not author's work)
+Materia*/
+materia*/
+*.pdf
+
+# Tracking datasets (course-provided)
+sequences/
